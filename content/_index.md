@@ -86,7 +86,7 @@ These days I help engineering teams at a financial services client make AI agent
 
 I prefer functional programming, and I lean towards [Gleam](https://gleam.run) for modeling business logic and building web applications.
 
-Gleam runs on [the BEAM](https://gotopia.tech/sessions/1013/the-soul-of-erlang-and-elixir), the virtual machine behind [Erlang](https://www.erlang.org/) and [Elixir](https://elixir-lang.org/), which allows for high concurrency, fault tolerance and efficient resource management, making it ideal for scalable systems. What I like most about the BEAM is its resiliency, its great community and how simple it is to build and operate, letting teams do more with less where other technologies need extra cloud infrastructure for the same capabilities.
+Gleam runs on [the BEAM](https://www.youtube.com/watch?v=JvBT4XBdoUE), the virtual machine behind [Erlang](https://www.erlang.org/) and [Elixir](https://elixir-lang.org/), which allows for high concurrency, fault tolerance and efficient resource management, making it ideal for scalable systems. What I like most about the BEAM is its resiliency, its great community and how simple it is to build and operate, letting teams do more with less where other technologies need extra cloud infrastructure for the same capabilities.
 
 I organize the [Elixir, Erlang & Gleam Munich Meetup](https://www.meetup.com/elixir-munich/) and the [FP Stammtisch Munich](https://luma.com/fp-munich), and I'm always keen to hear from teams running the BEAM in production.
 
